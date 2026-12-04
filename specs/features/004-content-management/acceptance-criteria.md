@@ -17,11 +17,13 @@
 - En Footer y créditos, las claves de enlaces y grupos publicados son internas; la sección se muestra sin controles de edición.
 - Las acciones editoriales distinguen visualmente su tipo mediante icono y texto, admiten foco visible y tamaño táctil, se distribuyen sin desbordamiento en móvil y respetan la preferencia de movimiento reducido.
 - En escritorio, las acciones de la portada se ubican cerca de sus textos, botones e imagen; cada sección presenta sus acciones dentro de su propia vista previa. En móvil, los controles aparecen antes del contenido y no lo cubren.
+- En la copia editorial móvil de Portada principal, «Editar textos» precede el bloque de encabezado y descripción, «Editar nombres de botones» precede ambas acciones y «Editar imagen» precede la imagen; los tres puntos siguen sus bloques aunque cambien los textos. Cada acción aparece una sola vez, sin desplazamiento horizontal y con su diálogo, permisos y guardado vigentes. Escritorio conserva su distribución editorial y la portada pública su marcado y comportamiento por defecto.
 - La vista previa administrativa muestra el activo de respaldo aunque la vista pública no esté levantada.
 - “Conoce OLCOMEP” permite editar antetítulo, título y dos párrafos sin exponer HTML, estilos, logotipo ni anclas a edición libre.
 - La administración permite alternar entre portada y “Conoce OLCOMEP”; cada sección conserva de forma independiente su borrador, publicación y estado editorial.
 - La vista pública y la vista previa administrativa reutilizan el mismo componente para “Conoce OLCOMEP” y mantienen contenido local de respaldo cuando la API no responde.
 - El calendario permite editar sus textos, el texto de la acción del manual y las actividades ordenadas mediante campos estructurados, sin editar el destino ni usar HTML libre.
+- En la copia editorial móvil del Calendario, los controles de textos, actividades y nombre del enlace aparecen una vez junto a sus bloques respectivos; su ubicación fue validada en móvil. «Editar manual» aparece una vez junto a «Descargar PDF» o inmediatamente encima cuando el ancho no alcanza, como control distinto del nombre del enlace. No hay desbordamiento horizontal; diálogos y permisos conservan su comportamiento, y escritorio y vista pública mantienen su presentación.
 - Administración permite cargar o reemplazar el manual anual únicamente con un PDF real de hasta 16 MB; guardar sin seleccionar archivo conserva el manual relacionado vigente.
 - Un manual exclusivo del borrador se previsualiza con autenticación y `private, no-store`, pero no responde desde la ruta pública antes de publicar.
 - Al publicar, la vista pública ofrece acciones para abrir y descargar el PDF mediante su URL UUID; sin una carga administrada utiliza el manual institucional de respaldo.
@@ -31,18 +33,22 @@
 - Es posible publicar un calendario vacío; la vista pública muestra un estado explícito en lugar de una lista rota.
 - La vista pública y la previsualización reutilizan el mismo componente de calendario y conservan las 12 actividades oficiales como respaldo local.
 - Colaboradores y patrocinadores se administran como listas independientes que permiten agregar, eliminar, reordenar y editar instituciones.
+- En la copia editorial móvil de Colaboradores y patrocinadores, «Editar textos» aparece una sola vez antes del encabezado y «Editar instituciones y logotipos» una sola vez al inicio del bloque de instituciones, encima del primer grupo de logotipos, incluso sin logotipos o con listas vacías. El segundo control abre el diálogo compartido de ambas listas; no hay desbordamiento horizontal y se conservan permisos, escritorio y vista pública.
 - Cada institución exige nombre y acepta enlace y logotipo; los patrocinadores también aceptan descripción y pueden publicarse sin imagen.
 - Los logotipos nuevos se validan como JPEG, PNG o WebP de al menos 128 px y se relacionan con la revisión mediante `content_revision_media`.
 - Una revisión conserva los logotipos no reemplazados, las versiones históricas mantienen sus relaciones y solo los medios de publicaciones vigentes se entregan anónimamente.
 - La vista pública y la previsualización reutilizan el mismo componente y mantienen las cinco universidades y el patrocinador textual como respaldo local.
 - “Acerca de nosotros” permite administrar párrafos introductorios, hitos cronológicos y párrafos de cierre como colecciones dinámicas.
 - «Editar títulos y párrafos» muestra los textos de introducción y cierre junto a sus títulos; «Editar hitos de la historia» muestra solo la cronología. Ambos accesos conservan un borrador y una publicación de la sección.
+- En la copia editorial móvil de Acerca de nosotros, «Editar títulos y párrafos» aparece una sola vez inmediatamente sobre «Nuestra historia / Acerca de nosotros» y «Editar hitos de la historia» una sola vez al inicio de la cronología, junto al primer hito o justo encima si falta ancho, también con la colección vacía. Su ubicación sigue los bloques aunque cambie el texto del hito, sin desbordamiento horizontal; conserva diálogos, permisos y guardado, la disposición de escritorio y el marcado público.
 - Los hitos pueden agregarse, eliminarse y reordenarse y exigen periodo, título y descripción.
 - La vista pública y la previsualización comparten el componente de historia institucional y conservan el contenido confirmado como respaldo local.
 - Preguntas frecuentes permite agregar, editar, eliminar y reordenar preguntas y respuestas.
+- En la copia editorial móvil de Preguntas frecuentes, «Editar títulos» precede el encabezado y «Editar preguntas» precede la primera pregunta o acompaña el estado vacío. Cada control aparece una sola vez, sin desbordamiento horizontal, y conserva diálogo, permisos y guardado. Escritorio mantiene su distribución editorial y la vista pública su marcado predeterminado; los acordeones no cambian.
 - El bloque de Información general y sus rutas no se muestran ni editan; la API conserva la clave histórica y omite los campos retirados.
 - La vista pública y la previsualización comparten el componente y muestran un estado explícito cuando la colección está vacía.
 - Coordinaciones regionales permite agregar, editar, eliminar y reordenar regiones y sus contactos, además de administrar varios correos por contacto.
+- En la copia editorial móvil de Coordinaciones regionales, «Editar textos» aparece una sola vez inmediatamente antes del encabezado principal y «Editar regiones y personas» una sola vez inmediatamente antes del encabezado del directorio, también con lista vacía o búsqueda sin resultados. Su ubicación no depende del texto visible, no causa desbordamiento horizontal y conserva búsqueda, diálogos, permisos, escritorio y vista pública.
 - Cada contacto regional permite cargar, reemplazar y retirar una fotografía; la relación permanece estable al editar o reordenar, y la ausencia de foto muestra una silueta sin alterar la retícula.
 - El directorio regional conserva el buscador visible y representa cada asesoría como una tarjeta en un carrusel manual responsive, sin reproducción automática, operable por toque, desplazamiento y teclado, con controles de foco visible y respeto por movimiento reducido.
 - Una fotografía exclusiva del borrador se previsualiza con autenticación y `private, no-store`, pero no responde desde la ruta pública de medios antes de publicar.
@@ -51,6 +57,7 @@
 - La vista pública y la previsualización comparten el componente regional; los datos públicos vigentes se conservan como respaldo local hasta la primera publicación editorial.
 - En la portada, únicamente los textos de los botones son editables: sus destinos oficiales permanecen protegidos en administración y la API los restablece aunque una solicitud intente modificarlos.
 - Edición vigente permite administrar el estado de inscripción, la descarga masiva y la promoción audiovisual mediante campos estructurados y enlaces validados.
+- En la copia editorial móvil de Edición vigente, «Editar textos» aparece una vez antes del encabezado principal, «Editar nombres de enlaces» una vez antes del encabezado de inscripción, «Editar documentos» una vez al inicio del bloque de documentos y «Editar archivos e imagen» una vez antes de la descarga XLSX, también sin documentos o plantilla. Los controles siguen sus bloques sin depender del año o las etiquetas, no desbordan y conservan diálogos, permisos, escritorio y vista pública.
 - Los documentos oficiales pueden agregarse, editarse, eliminarse y reordenarse; administración solicita el PDF y muestra su nombre, apertura y descarga sin exponer formato ni destino como campos manuales.
 - Cada PDF nuevo se valida, almacena por año con UUID, permanece privado en borrador y solo se sirve públicamente tras publicar; el formato y el icono se derivan del archivo.
 - La plantilla de inscripción masiva se administra como un único XLSX versionado por revisión: puede subirse, sustituirse o retirarse, sin exponer su destino técnico y sin cambiar la versión pública antes de publicar.
@@ -63,6 +70,7 @@
 - Un recurso nuevo de Contacto se inserta debajo del canal de OLCOMEP en YouTube; el botón «¡Califícame!» permanece en el encabezado.
 - Los correos se normalizan, los teléfonos generan enlaces `tel:` saneados y los recursos aceptan únicamente rutas internas o HTTP(S).
 - La vista pública y la previsualización comparten el componente de contacto y muestran estados explícitos para colecciones vacías.
+- En la copia editorial móvil de Contacto, «Editar textos» aparece una vez antes del título principal y «Editar datos de contacto» una vez después del nombre y cargo, justo antes de teléfonos, correos o estado vacío. Los controles no dependen de la cantidad de teléfonos, no desbordan y conservan sus diálogos, permisos, «Otros recursos», escritorio y vista pública.
 - La página pública usa un único flujo de carga para las ocho secciones, sin duplicar estados y condiciones de integración en `HomePage`.
 - Una respuesta parcial solo actualiza las secciones publicadas presentes; las demás conservan su último contenido válido o su respaldo local.
 - Un error posterior no vacía ni revierte el contenido válido que ya se mostró.
@@ -112,6 +120,7 @@
 - Al publicar una edición PDF posterior desde administración, la edición anterior aparece en el archivo histórico con sus materiales y destinos originales, sin una operación de traslado ni cambio de contrato API.
 - «Editar cuadernillos» aparece junto a la colección vigente; las ediciones PDF históricas se muestran como solo consulta y la API rechaza sus cambios de contenido o archivos, mientras los textos generales siguen siendo editables.
 - «Editar cuadernillos PDF» aparece junto a la colección vigente y «Editar cuadernillos interactivos» junto a su título y selector; cada acceso muestra solo las ediciones de su tipo. Cada interactivo admite enlace e ícono propio; un ícono nuevo supera 1 MB o 512 píxeles por lado es rechazado, con recomendación de 256 × 256 píxeles.
+- En la copia editorial móvil de Recursos y cuadernillos, «Editar cuadernillos PDF» aparece una sola vez inmediatamente antes del título de la colección PDF vigente, o antes de su estado vacío cuando no hay edición. Su ubicación sigue el bloque sin depender del año o de los archivos y abre el mismo diálogo; los otros accesos, escritorio y vista pública conservan su ubicación.
 - Los dos accesos contextuales a cuadernillos conservan el estilo de las demás acciones editoriales: forma redondeada, borde lateral amarillo, ícono de documento para PDF, ícono de internet para interactivos y estados visibles de hover y foco.
 - Cada cuadernillo PDF nuevo requiere cargar un archivo PDF válido de hasta 16 MB. El administrador puede reemplazarlo sin editar el destino; la API genera la URL a partir del UUID y conserva los enlaces heredados hasta su reemplazo.
 - La imagen decorativa opcional de cualquier material se carga o reemplaza mediante archivo JPEG, PNG o WebP; su ruta no es editable. Las imágenes heredadas se conservan al guardar sin reemplazo y pueden retirarse. Un material sin imagen se muestra correctamente.

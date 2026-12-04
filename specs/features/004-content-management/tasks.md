@@ -8,10 +8,12 @@
 - [x] Separar la portada React de sus datos.
 - [x] Consumir la publicación con respaldo local en la vista pública.
 - [x] Incorporar edición, carga, vista previa y publicación en administración.
+- [ ] Anclar los tres controles de Portada principal a sus bloques en la copia editorial móvil y comprobar unicidad, ancho, escritorio y vista pública.
 - [x] Añadir pruebas del esquema y flujo editorial.
 - [x] Ejecutar builds, pruebas y verificación de migración reversible.
 - [x] Especificar la futura sección editorial de contacto.
 - [x] Implementar y verificar la sección editorial de contacto.
+- [ ] Anclar «Editar textos» al título y «Editar datos de contacto» entre cargo y lista de medios en la copia editorial móvil; comprobar unicidad, teléfonos ausentes, datos vacíos, ancho, escritorio y vista pública.
 - [x] Formalizar y probar la regla estable de borrador y publicación pública.
 - [x] Centralizar la carga y combinación de publicaciones en la vista pública.
 - [x] Versionar la publicación pública y habilitar revalidación mediante `ETag`.
@@ -20,6 +22,10 @@
 - [x] Incorporar fotografías versionadas y reemplazables por contacto regional, con silueta de respaldo y previsualización autenticada de borradores.
 - [x] Presentar el directorio regional como carrusel manual responsive de tarjetas por asesor, conservando búsqueda, estados accesibles y movimiento reducido.
 - [x] Sustituir el destino editable del manual del calendario por la carga versionada de un PDF anual, con previsualización privada y acciones públicas de apertura y descarga tras publicar.
+- [ ] Anclar los dos controles de Colaboradores y patrocinadores a sus bloques en la copia editorial móvil y comprobar unicidad, listas sin logotipos, ancho, escritorio y vista pública.
+- [ ] Anclar «Editar textos» al encabezado principal y «Editar regiones y personas» al encabezado del directorio en la copia editorial móvil; comprobar estados sin resultados y vacíos, unicidad, ancho, escritorio y vista pública.
+- [x] Anclar los tres controles contextuales del Calendario a sus bloques en la copia editorial móvil; la persona usuaria validó su ubicación.
+- [ ] Anclar «Editar manual» al bloque de descarga en la copia editorial móvil, comprobar su unicidad y ajuste en ancho angosto, y conservar escritorio, vista pública, permisos y diálogos.
 - [x] Actualizar el portal técnico para documentar el manual PDF y servir Swagger UI localmente sin depender de una CDN.
 - [x] Proteger los destinos oficiales de los dos botones de la portada y retirar su edición del formulario administrativo.
 - [x] Extender la revalidación automática al carrusel y la galería de eventos.
@@ -35,11 +41,14 @@
 - [x] Integrar carrusel y galería de eventos en la copia editorial continua, eliminar su navegación por pestañas y trasladar “Usuarios” a la barra de sesión exclusiva de Master.
 - [x] Sustituir los destinos manuales de documentos de Edición vigente por carga PDF anual, metadatos derivados y publicación versionada.
 - [x] Administrar la plantilla XLSX como medio anual sustituible o retirable y reorganizar Edición vigente en capítulos editoriales claros.
+- [ ] Ubicar «Editar cuadernillos PDF» antes del título de la colección vigente en la copia editorial móvil; comprobar unicidad, edición ausente, ancho, escritorio y vista pública.
+- [ ] Anclar los cuatro controles de Edición vigente a encabezado, inscripción, documentos y plantilla en la copia editorial móvil; comprobar unicidad, estados sin documentos o plantilla, ancho, escritorio y vista pública.
 - [x] Retirar la simulación móvil/escritorio del editor y delegar el comportamiento responsive al ancho real del navegador.
 - [x] Delimitar cada bloque con un separador editorial y nombrar explícitamente su acción de edición.
 - [x] Dirigir Cómo participar a Edición vigente y retirar su tarjeta intermedia de Información general, incluidas revisiones anteriores.
 - [x] Abrir directamente el PDF vigente desde Reglamento y retirar su tarjeta intermedia de Información general, incluidas revisiones anteriores.
 - [x] Retirar el bloque de Información general y sus tarjetas, y mantener Preguntas frecuentes como sección y editor propios bajo la clave de API existente.
+- [ ] Anclar «Editar títulos» y «Editar preguntas» a sus bloques en la copia editorial móvil de Preguntas frecuentes; comprobar unicidad, estado vacío, ancho, escritorio y vista pública.
 - [x] Mover Acerca entre Galería y Contacto en el Header, incluidos borradores y publicaciones anteriores, conservando destinos.
 - [x] Sustituir la presentación textual del recurso `calificame` por el botón institucional CSS en Contacto, conservando el enlace editorial.
 - [x] Retirar del editor de Contacto los controles del recurso `calificame` sin eliminarlo del contenido publicado o del borrador.
@@ -71,3 +80,4 @@
 - [x] Retirar «Actualizar contenido» de la barra de sesión; mantener las cargas iniciales y posteriores a las acciones.
 - [x] Implementar la identidad institucional global con edición independiente de los logotipos OLCOMEP y MEP, exclusiva de Master, con resoluciones recomendadas, borrador, publicación y consumo en ambas aplicaciones.
 - [x] Separar en «Acerca de nosotros» la edición de títulos y párrafos de la edición de hitos, conservando un solo borrador y publicación.
+- [ ] Anclar los dos controles de Acerca de nosotros a sus bloques en la copia editorial móvil y comprobar unicidad, cronología vacía, ancho, escritorio y vista pública.

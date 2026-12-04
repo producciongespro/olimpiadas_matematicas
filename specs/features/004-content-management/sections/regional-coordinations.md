@@ -46,3 +46,5 @@
 - Una lista vacía muestra un estado explícito y no rompe la sección.
 
 - Acciones administrativas: textos y directorio de regiones, personas y fotografías se editan desde accesos separados y guardan un único borrador de la sección.
+- En la previsualización editorial móvil, «Editar textos» aparece inmediatamente antes del encabezado principal de la sección y «Editar regiones y personas» inmediatamente antes del encabezado del directorio. Son puntos ligados a los bloques del componente, independientes de los textos editoriales y visibles una sola vez, incluso si la búsqueda no devuelve contactos o la colección está vacía.
+- Las acciones no alteran la búsqueda, el carrusel, los diálogos ni los permisos y no producen desplazamiento horizontal. Escritorio y vista pública conservan su presentación.

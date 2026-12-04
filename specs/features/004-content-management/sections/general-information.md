@@ -23,3 +23,5 @@ La clave editorial y de API `general-information` se conserva para mantener las 
 - La vista pública conserva las preguntas predeterminadas como respaldo si la API falla.
 
 - Acciones administrativas: títulos y preguntas frecuentes se editan desde accesos separados y guardan un único borrador de la sección.
+- En la copia editorial móvil, «Editar títulos» aparece inmediatamente encima del antetítulo y título; «Editar preguntas» aparece inmediatamente antes de la primera pregunta, una sola vez para toda la colección, y junto al estado vacío si no hay preguntas. Los controles siguen sus bloques, no producen desbordamiento horizontal y conservan diálogo, permisos y guardado.
+- En escritorio se conserva la distribución editorial superpuesta. La vista pública mantiene el marcado predeterminado y los acordeones no cambian.

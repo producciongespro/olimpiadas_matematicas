@@ -4,7 +4,63 @@
 
 Este archivo permite retomar la reingeniería de OLCOMEP desde otra computadora o una nueva conversación sin depender del historial de chats. Debe actualizarse después de cambios relevantes en arquitectura, configuración, funcionalidades, verificaciones, despliegue o prioridades.
 
-Última actualización: **24-11-2026**.
+Última actualización: **04-12-2026**.
+
+## Cierre de la iteración del 04-12-2026 — Botones del admin móvil
+
+- La iteración ubica los botones de edición junto a sus bloques en Portada principal, Calendario, Preguntas frecuentes, Acerca de nosotros, Colaboradores y patrocinadores, Coordinaciones regionales, Edición vigente, Recursos y cuadernillos y Contacto. Los controles se inyectan en la vista previa administrativa; no se cambian los contratos de API ni los permisos, diálogos y guardado.
+- En la revisión guiada se confirmó la ubicación final de los controles de Calendario (incluido «Editar manual» junto a «Descargar PDF»), Preguntas frecuentes, Acerca de nosotros, Colaboradores y patrocinadores (botón de instituciones y logotipos), Coordinaciones regionales, Edición vigente, Recursos y cuadernillos y Contacto (datos justo antes del primer teléfono). La Portada principal también mostró la actualización en la vista local.
+- Verificación de cierre: los builds de admin-web y public-web finalizaron con 1 757 y 1 616 módulos, respectivamente, y `git diff --check` no reportó errores. No se hizo una nueva pasada exhaustiva por los estados vacíos, los anchos extremos y escritorio. Sin publicación de contenido ni despliegue.
+
+## Actualización del 04-12-2026 — Controles de Contacto en admin móvil
+
+- Allan validó visualmente la ubicación del acceso PDF de Recursos y cuadernillos.
+- Tras la corrección visual aprobada por Allan, en la copia editorial móvil de Contacto «Editar textos» queda antes del título principal y «Editar datos de contacto» después del nombre y cargo, antes de la lista de teléfonos y correos o del estado vacío. Los puntos siguen la estructura del componente, aparecen una sola vez y permanecen disponibles sin teléfonos ni otros medios. Se conservan «Otros recursos», diálogos, permisos, guardado, escritorio y vista pública.
+- Se actualizaron la especificación individual, criterios y tareas. Tras la corrección, `npm run build --workspace=@olcomep/admin-web` volvió a finalizar con 1 757 módulos. Queda pendiente confirmar visualmente la nueva posición del control de datos, incluido el estado sin teléfonos y un ancho angosto.
+
+## Actualización del 04-12-2026 — Acceso PDF de Recursos y cuadernillos en admin móvil
+
+- Allan validó visualmente los cuatro accesos de Edición vigente en móvil.
+- El acceso existente «Editar cuadernillos PDF» se muestra en la copia editorial móvil inmediatamente antes del título de la colección PDF vigente, ligado a ese bloque y sin depender del año o de sus archivos. Si no existe edición PDF, permanece antes del estado vacío. Solo una copia es visible por ancho; mantiene el mismo diálogo. «Editar textos», interactivos, escritorio y vista pública conservan sus posiciones.
+- Se actualizaron la especificación individual, criterios y tareas. `npm run build --workspace=@olcomep/admin-web` finalizó con 1 757 módulos. Queda pendiente la inspección visual móvil de este acceso, incluida una edición ausente y el ancho angosto.
+
+## Actualización del 04-12-2026 — Controles de Edición vigente en admin móvil
+
+- Allan confirmó visualmente la ubicación corregida de los dos controles de Coordinaciones regionales.
+- La copia editorial móvil de Edición vigente ancla «Editar textos» antes del encabezado principal, «Editar nombres de enlaces» antes del encabezado de inscripción, «Editar documentos» al inicio de la colección de documentos y «Editar archivos e imagen» antes de la descarga XLSX. Los cuatro accesos siguen bloques estructurales, aparecen una sola vez y permanecen visibles sin documentos o plantilla.
+- Se conservan acciones, diálogos, permisos y guardado, así como escritorio y vista pública. Se actualizaron la especificación individual, criterios y tareas. `npm run build --workspace=@olcomep/admin-web` finalizó con 1 757 módulos. Falta la validación visual móvil de Allan, especialmente con documentos o plantilla ausentes y en ancho angosto.
+
+## Actualización del 04-12-2026 — Controles de Coordinaciones regionales en admin móvil
+
+- Allan validó la ubicación del único control «Editar instituciones y logotipos» de Colaboradores y patrocinadores.
+- Tras la prueba visual de Allan, la copia editorial móvil de Coordinaciones regionales coloca «Editar textos» inmediatamente antes del encabezado principal y «Editar regiones y personas» inmediatamente antes del encabezado del directorio. Los puntos opcionales pertenecen a los bloques del componente y no dependen de cadenas literales; cada acción aparece una sola vez y permanece accesible con búsqueda o colección vacía.
+- El cambio conserva búsqueda, carrusel, diálogos, permisos y guardado, así como las acciones de escritorio y el marcado público. Se actualizaron especificación, criterios y tareas. `npm run build --workspace=@olcomep/admin-web` finalizó con 1 757 módulos. Queda pendiente la inspección visual móvil con sesión MEP.
+
+## Actualización del 04-12-2026 — Controles de Colaboradores y patrocinadores en admin móvil
+
+- La copia editorial móvil coloca «Editar textos» antes del encabezado y el único «Editar instituciones y logotipos» entre el título de instituciones y la primera lista de logotipos. El acceso compartido permanece disponible aunque no haya logotipos o las listas estén vacías; conserva el diálogo de colaboradores y patrocinadores, permisos y guardado.
+- El cambio se limita a la previsualización administrativa móvil. Escritorio conserva sus acciones actuales y la vista pública no recibe controles. Se actualizaron la especificación individual, criterios y tareas. `npm run build --workspace=@olcomep/admin-web` finalizó con 1 757 módulos; la inspección visual móvil y escritorio sigue pendiente de sesión MEP autorizada.
+
+## Actualización del 04-12-2026 — Controles de Acerca de nosotros en admin móvil
+
+- La copia editorial móvil ancla «Editar títulos y párrafos» inmediatamente antes del bloque de introducción y «Editar hitos de la historia» al inicio de la cronología, incluso sin hitos. Cada acción aparece una sola vez y sigue su bloque aunque cambie el texto editorial. Se actualizaron la especificación individual, los criterios y las tareas.
+- Se conservaron las acciones de escritorio, los diálogos, permisos y guardado; la vista pública mantiene su estructura sin controles. `npm run build --workspace=@olcomep/admin-web` finalizó con 1 757 módulos y `git diff --check` no encontró errores. Queda pendiente la inspección visual móvil y escritorio con una sesión administrativa MEP autorizada, incluido el ajuste en ancho angosto y la cronología vacía; no se publicó ni desplegó.
+
+## Actualización del 04-12-2026 — Controles de Preguntas frecuentes en admin móvil
+
+- Se especificó la ubicación de «Editar títulos» sobre el encabezado y «Editar preguntas» antes de la colección, incluido su estado vacío. La implementación conserva las acciones y el borrador existentes, la distribución de escritorio, el marcado público y los acordeones.
+- `npm run build --workspace=@olcomep/admin-web` finalizó con 1 757 módulos y `git diff --check` no encontró errores. La inspección visual móvil y escritorio queda pendiente de una sesión MEP autorizada; no se publicó ni desplegó.
+
+## Actualización del 04-12-2026 — Controles de Portada principal en admin móvil
+
+- La copia editorial móvil de Portada principal ancla «Editar textos» antes del bloque de encabezado y descripción, «Editar nombres de botones» antes de las dos acciones y «Editar imagen» antes de la imagen. Los puntos opcionales del componente compartido siguen la estructura de esos bloques; las acciones existentes conservan diálogo, permisos y guardado. En escritorio siguen las acciones superpuestas y la vista pública usa el marcado por defecto.
+- Se actualizaron la especificación individual, criterios y tareas. `npm run build --workspace=@olcomep/admin-web` finalizó con 1 757 módulos y `git diff --check` no encontró errores. La inspección visual móvil y escritorio, incluida la ausencia de desbordamiento horizontal y la unicidad visible de cada control, requiere una sesión administrativa MEP autorizada; no se publicaron datos ni se desplegó.
+
+## Actualización del 04-12-2026 — Piloto local de controles del Calendario móvil
+
+- La copia editorial administrativa del Calendario ubica «Editar textos» antes del encabezado, «Editar actividades» al inicio del cronograma y «Editar nombre del enlace» encima del enlace del manual en móvil. Los puntos de renderizado se vinculan a los bloques del componente compartido y admiten contenido editorial variable y calendario vacío. Cada acción se muestra una vez; «Editar manual», diálogos, permisos y contratos de API siguen vigentes.
+- El cambio de controles se limita a la copia administrativa móvil. En escritorio se conservan las acciones superpuestas; la vista pública no recibe controles. La entrada local del admin cargó, pero la revisión visual interna móvil y escritorio requiere una sesión MEP autorizada. No se modificaron datos ni se desplegó.
+- La persona usuaria validó en móvil la ubicación de «Editar textos», «Editar actividades» y «Editar nombre del enlace». Se ajustó únicamente «Editar manual» para presentarlo junto a «Descargar PDF» dentro del bloque del archivo, con salto inmediato a la línea anterior si el ancho no permite ambos. Permanece pendiente la validación visual de este cuarto control en móvil y de la conservación de escritorio con sesión MEP.
 
 ## Actualización del 24-11-2026 — Rutas del entorno institucional `_test`
 

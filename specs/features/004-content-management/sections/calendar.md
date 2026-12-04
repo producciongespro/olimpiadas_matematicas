@@ -10,3 +10,5 @@
 - Protegidos: destino y metadatos del manual, diseño de cronología, iconos, numeración y ancla `#calendario`.
 
 - Acciones administrativas: textos, nombre del enlace al manual, actividades y manual PDF se editan desde accesos separados y guardan un único borrador de la sección.
+- En la previsualización editorial móvil, el componente del Calendario ofrece puntos de renderizado opcionales ligados a sus bloques: «Editar textos» inmediatamente antes del encabezado de la edición, «Editar actividades» al inicio del listado, «Editar nombre del enlace» encima del enlace del manual y «Editar manual» junto a «Descargar PDF» en el bloque del archivo. El control de actividades puede ocupar la línea anterior a la primera fecha y «Editar manual» se coloca inmediatamente encima de «Descargar PDF» cuando no caben lado a lado. Los puntos no dependen del año, fecha ni texto publicados.
+- Cada acción aparece una sola vez y los controles no producen desplazamiento horizontal. En escritorio se mantiene la distribución editorial vigente; la vista pública no recibe controles ni cambia su presentación.

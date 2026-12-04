@@ -149,10 +149,52 @@ const editors = {
 }
 
 function CanvasSection({ children, label, onSelect, selected, sectionKey }) {
+  const heroControl = (action) => {
+    const actionLabel = actionsFor('hero').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`hero-inline-control hero-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Portada principal`} data-editorial-action={action} onClick={() => onSelect('hero', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const calendarControl = (action) => {
+    const actionLabel = actionsFor('calendar').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`calendar-inline-control calendar-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Calendario`} data-editorial-action={action} onClick={() => onSelect('calendar', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const faqControl = (action) => {
+    const actionLabel = actionsFor('general-information').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`faq-inline-control faq-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Preguntas frecuentes`} data-editorial-action={action} onClick={() => onSelect('general-information', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const aboutControl = (action) => {
+    const actionLabel = actionsFor('about').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`about-inline-control about-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Acerca de nosotros`} data-editorial-action={action} onClick={() => onSelect('about', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const partnersControl = (action) => {
+    const actionLabel = actionsFor('partners').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`partners-inline-control partners-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Colaboradores y patrocinadores`} data-editorial-action={action} onClick={() => onSelect('partners', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const regionalControl = (action) => {
+    const actionLabel = actionsFor('regional-coordinations').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`regional-inline-control regional-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Coordinaciones regionales`} data-editorial-action={action} onClick={() => onSelect('regional-coordinations', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const editionControl = (action) => {
+    const actionLabel = actionsFor('current-edition').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`edition-inline-control edition-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Edición vigente`} data-editorial-action={action} onClick={() => onSelect('current-edition', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const contactControl = (action) => {
+    const actionLabel = actionsFor('contact').find(([key]) => key === action)?.[1]
+    const Icon = actionIcons[action]
+    return <div className={`contact-inline-control contact-inline-control-${action}`} key={action}><button aria-label={`${actionLabel} de Contacto`} data-editorial-action={action} onClick={() => onSelect('contact', action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button></div>
+  }
+  const calendarChildren = sectionKey === 'calendar' ? <CalendarSection content={children.props.content} editorialControls={{ texts: calendarControl('texts'), items: calendarControl('items'), buttons: calendarControl('buttons'), files: calendarControl('files') }}/> : children
+  const previewChildren = sectionKey === 'hero' ? <HeroSection content={children.props.content} editorialControls={{ texts: heroControl('texts'), buttons: heroControl('buttons'), images: heroControl('images') }}/> : sectionKey === 'general-information' ? <GeneralInformationSection content={children.props.content} editorialControls={{ texts: faqControl('texts'), items: faqControl('items') }}/> : sectionKey === 'about' ? <AboutUsSection content={children.props.content} editorialControls={{ texts: aboutControl('texts'), items: aboutControl('items') }}/> : sectionKey === 'partners' ? <PartnersSection content={children.props.content} editorialControls={{ texts: partnersControl('texts'), items: partnersControl('items') }}/> : sectionKey === 'regional-coordinations' ? <RegionalCoordinationSection content={children.props.content} editorialControls={{ texts: regionalControl('texts'), items: regionalControl('items') }}/> : sectionKey === 'current-edition' ? <CurrentEditionSection content={children.props.content} editorialControls={{ texts: editionControl('texts'), buttons: editionControl('buttons'), items: editionControl('items'), files: editionControl('files') }}/> : sectionKey === 'contact' ? <ContactSection content={children.props.content} editorialControls={{ texts: contactControl('texts'), items: contactControl('items') }}/> : calendarChildren
   return <div className={`editorial-canvas-section ${selected ? 'editorial-canvas-section-selected' : ''}`} data-editorial-section={sectionKey}>
     <div className="editorial-section-control"><span><small>Sección editorial</small><strong>{label}</strong></span><small className="editorial-section-hint">Seleccione el contenido que desea cambiar</small></div>
     <div className="editorial-section-actions" aria-label={`Acciones de ${label}`}>{actionsFor(sectionKey).filter(([action]) => sectionKey !== 'resource-booklets' || action === 'texts').map(([action, actionLabel]) => { const Icon = actionIcons[action]; return <button aria-label={`${actionLabel} de ${label}`} data-editorial-action={action} key={action} onClick={() => onSelect(sectionKey, action)} type="button"><Icon aria-hidden="true" size={17}/>{actionLabel}</button> })}</div>
-    {children}
+    {previewChildren}
   </div>
 }
 

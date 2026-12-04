@@ -67,3 +67,5 @@ Permitir que el equipo autorizado mantenga la información institucional de cont
 Los créditos históricos ya no forman parte de Contacto; se publican y previsualizan desde la sección editorial independiente `site-footer`.
 
 - Acciones administrativas: textos y datos de contacto se editan desde accesos separados y guardan un único borrador de la sección.
+- En la copia editorial móvil, «Editar textos» aparece inmediatamente antes del título principal y «Editar datos de contacto» después del nombre y cargo, justo antes de la lista de teléfonos y correos. El segundo acceso permanece sobre el primer correo cuando no hay teléfonos y sobre el estado vacío si faltan ambos. Los puntos están ligados a esos bloques, no a las cadenas visibles, y cada acción aparece una sola vez.
+- Los controles conservan sus diálogos, permisos y guardado. «Otros recursos», escritorio y la vista pública mantienen su presentación y comportamiento; no hay desplazamiento horizontal causado por los controles.
